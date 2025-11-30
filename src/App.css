@@ -1,31 +1,122 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.parent {
+
+  width: 100%;
+  background-color: #111;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.card {
+  height: 300px;
+  width: 290px;
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
+}
+
+.card .top {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: space-between;
 }
 
-.App-link {
-  color: #61dafb;
+.top img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid #dadada;
+  object-fit: cover;
+  padding: 2px;
 }
 
-.heart {
-  color: #ff0000;
+.top button {
+  display: flex;
+  align-items: center;
+  border: 1px solid #c9bfbf;
+  padding: 5px 10px;
+  font-size: 13px;
+  border-radius: 10px;
+  gap: 5px;
+  background-color: transparent;
+  cursor: pointer;
 }
 
-.small {
-  font-size: 0.75rem;
+.center h3 {
+  font-size: 20px;
+  font-weight: 500;
+
+}
+
+.center h3 span {
+  font-size: 13px;
+  font-weight: 400;
+  color: #c9bfbf;
+}
+
+.center h2 {
+  font-size: 20px;
+  font-weight: 600;
+
+}
+
+.center .tag {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+
+}
+
+.center .tag h4 {
+  font-size: 12px;
+  color: #fff;
+  background-color: #b1b1b1;
+  border-radius: 6px;
+  padding: 3px 6px;
+  font-weight: 400;
+
+
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #b1b1b1;
+  padding-top: 15px 0px;
+}
+
+.bottom button {
+  background-color: #111;
+  color: #fff;
+  font-size: 13px;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 5px;
+
+
+}
+
+.bottom h3 {
+  font-size: 18PX;
+  margin-top: 5px;
+
+}
+
+.bottom p {
+  font-size: 13px;
+  color: #b1b1b1;
+
 }
